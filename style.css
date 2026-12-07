@@ -388,3 +388,8 @@ html{scroll-padding-top:5.25rem}
 #image-reader img{width:auto;min-width:min(55vw,32rem);max-width:100%;height:auto;max-height:70vh;object-fit:contain;margin:auto}
 #image-caption{margin-top:.7rem;max-width:75ch;color:#f4f4ef}
 @media(max-width:760px){.readers{grid-template-columns:1fr}.reader-body{max-height:18rem}.gallery-grid{gap:.65rem}}
+.evidence-card pre,.evidence-card pre code{background:#112a3b;color:#eff8ed}
+.programme-proof{display:block;max-width:65rem}
+.programme-proof a{aspect-ratio:auto;max-height:none;padding:.35rem}
+.programme-proof img{height:auto}
+.project:has(> .project-evidence.is-single) > .inline-results{grid-column:1 / -1;width:100%}

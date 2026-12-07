@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Portfolio de Christ René, étudiant en BUT GEII à Belfort. Projets en électronique, systèmes embarqués, instrumentation et automatisme."><meta property="og:type" content="website"><meta property="og:title" content="Christ René · Portfolio d’ingénierie"><meta property="og:description" content="Prototypes, mesures et projets de Christ René, étudiant en BUT GEII à Belfort."><title>Christ René · Électronique et systèmes embarqués</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=atelier-1"><script defer src="app.js"></script>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Portfolio de Christ René, étudiant en BUT GEII à Belfort. Projets en électronique, systèmes embarqués, instrumentation et automatisme."><meta property="og:type" content="website"><meta property="og:title" content="Christ René · Portfolio d’ingénierie"><meta property="og:description" content="Prototypes, mesures et projets de Christ René, étudiant en BUT GEII à Belfort."><title>Christ René · Électronique et systèmes embarqués</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=lecture-2"><script defer src="app.js?v=lecture-2"></script>
 </head>
 <body><a class="skip" href="#titre">Aller au contenu</a>
 <header class="mast"><div class="shell mast-inner">
@@ -50,7 +50,7 @@
 <h3>Sablier électronique</h3>
 <p class="case-role">J’ai participé à l’assemblage et au diagnostic d’une LED intermittente. Après la reprise de soudure, la séquence lumineuse était stable lors de l’essai rapporté.</p><a class="text-link" href="#pcb">Consulter la fiche du sablier</a></div>
 </article>
-<article class="case-lab">
+<article class="case-lab"><img class="front-panel" src="assets/tp-labview-face-avant.png" alt="Face avant du programme d’acquisition LabVIEW" loading="lazy">
 <p class="label">INSTRUMENTATION · NI USB-6003</p>
 <h3>Acquisition LabVIEW</h3><dl><div><dt>Fréquence mesurée</dt><dd>10,01 Hz</dd></div><div><dt>Tension crête à crête</dt><dd>5,00 Vpp</dd></div></dl>
 <p>Acquisition, export des relevés et analyse spectrale d’un signal de TP.</p><a class="text-link" href="#labview">Consulter la fiche LabVIEW</a>
@@ -265,13 +265,13 @@
 </figure>
 <details class="raw-data"><summary>Voir les 15 mesures</summary><div aria-label="Tableau de résultats" class="table-scroll" role="region" tabindex="0"><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau technique"><table class="skills"><thead><tr><th scope="col">Vitesse de rotation n (tr/min</th><th scope="col">Tension E aux bornes PA (V</th></tr></thead><tbody><tr><td>100</td><td>54</td></tr><tr><td>200</td><td>70</td></tr><tr><td>300</td><td>79</td></tr><tr><td>400</td><td>90</td></tr><tr><td>500</td><td>101</td></tr><tr><td>600</td><td>120</td></tr><tr><td>700</td><td>125</td></tr><tr><td>800</td><td>137</td></tr><tr><td>900</td><td>150</td></tr><tr><td>1000</td><td>161</td></tr><tr><td>1100</td><td>180</td></tr><tr><td>1200</td><td>191</td></tr><tr><td>1300</td><td>205</td></tr><tr><td>1400</td><td>220</td></tr><tr><td>1500</td><td>230</td></tr></tbody></table></div></div>
 </details>
-<p><a download="" href="data/mcc-a-vide.csv">Télécharger les mesures à vide (CSV)</a>
+<p><a href="#mcc-a-vide-lecture">Consulter le tableau de mesures</a>
 </p>
 <h4>Fonctionnement en charge</h4>
 <p>À 1 505 tr/min, le courant d’induit passe de 1,00 A à 9,50 A entre les charges indiquées de 0 % et 70 %. L’excitation reste à 0,8 A.</p>
 <figure><svg aria-label="Courant induit (A) en fonction de Charge indiquée (%)" class="plot" role="img" viewbox="0 0 640 300"><path d="M60 246.0H620" stroke="#d8d8d8"></path><text text-anchor="end" x="51" y="250.0">0</text><path d="M60 200.8H620" stroke="#d8d8d8"></path><text text-anchor="end" x="51" y="204.8">2</text><path d="M60 155.6H620" stroke="#d8d8d8"></path><text text-anchor="end" x="51" y="159.6">4</text><path d="M60 110.4H620" stroke="#d8d8d8"></path><text text-anchor="end" x="51" y="114.4">6</text><path d="M60 65.19999999999999H620" stroke="#d8d8d8"></path><text text-anchor="end" x="51" y="69.19999999999999">8</text><path d="M60 20.0H620" stroke="#d8d8d8"></path><text text-anchor="end" x="51" y="24.0">10</text><text text-anchor="middle" x="60.0" y="264">0</text><text text-anchor="middle" x="140.0" y="264">10</text><text text-anchor="middle" x="220.0" y="264">20</text><text text-anchor="middle" x="300.0" y="264">30</text><text text-anchor="middle" x="380.0" y="264">40</text><text text-anchor="middle" x="460.0" y="264">50</text><text text-anchor="middle" x="540.0" y="264">60</text><text text-anchor="middle" x="620.0" y="264">70</text><path d="M60 20V246H620" fill="none" stroke="#62676c"></path><text text-anchor="middle" x="320.0" y="291">Charge indiquée (%)</text><text text-anchor="middle" transform="rotate(-90 15 150.0)" x="15" y="150.0">Courant induit (A)</text><polyline fill="none" points="60.00,223.40 140.00,172.10 220.00,130.51 300.00,81.02 380.00,74.24 460.00,61.13 540.00,51.64 620.00,31.30" stroke="#24496b" stroke-width="2.5"></polyline><circle cx="60.00" cy="223.40" fill="#24496b" r="3"><title>0 ; 1</title></circle><circle cx="140.00" cy="172.10" fill="#24496b" r="3"><title>10 ; 3.27</title></circle><circle cx="220.00" cy="130.51" fill="#24496b" r="3"><title>20 ; 5.11</title></circle><circle cx="300.00" cy="81.02" fill="#24496b" r="3"><title>30 ; 7.3</title></circle><circle cx="380.00" cy="74.24" fill="#24496b" r="3"><title>40 ; 7.6</title></circle><circle cx="460.00" cy="61.13" fill="#24496b" r="3"><title>50 ; 8.18</title></circle><circle cx="540.00" cy="51.64" fill="#24496b" r="3"><title>60 ; 8.6</title></circle><circle cx="620.00" cy="31.30" fill="#24496b" r="3"><title>70 ; 9.5</title></circle></svg><figcaption>Mesures reprises du tableau du rapport ENER3, sans extrapolation.</figcaption>
 </figure>
-<p><a download="" href="data/mcc-en-charge.csv">Télécharger les mesures en charge (CSV)</a>
+<p><a href="#mcc-en-charge-lecture">Consulter le tableau de mesures</a>
 </p>
 <p class="source">Source : TP1 ENER3, 21 septembre 2026, tableaux expérimentaux de la MCC.</p>
 </details>
@@ -333,7 +333,7 @@ void main() {
 <p class="source">Source : TP1 ELEN3 (manip) et TP2 ELEN3 (simul).</p>
 <h4>Comparaison des temps de commutation mesurés</h4><div aria-label="Tableau de résultats" class="table-scroll" role="region" tabindex="0"><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau technique"><table class="skills"><thead><tr><th scope="col">Temps</th><th scope="col">TTL (ns)</th><th scope="col">CMOS (ns)</th><th scope="col">CMOS + 47 pF (ns)</th></tr></thead><tbody><tr><td>tr</td><td>12</td><td>41.40</td><td>66.40</td></tr><tr><td>tf</td><td>20.60</td><td>40.20</td><td>66.40</td></tr><tr><td>tplh</td><td>18.40</td><td>72</td><td>96.80</td></tr><tr><td>tphl</td><td>27.20</td><td>67.20</td><td>95.20</td></tr></tbody></table></div></div>
 <p>Sur les portes étudiées, l’ajout de 47 pF fait passer le temps de montée de 41,40 ns à 66,40 ns, soit une augmentation d’environ 60 %. Cette observation concerne les composants et conditions du TP, pas toutes les familles TTL et CMOS.</p>
-<p><a download="" href="data/ttl-cmos.csv">Télécharger le tableau comparatif (CSV)</a>
+<p><a href="#ttl-cmos-lecture">Consulter le tableau de mesures</a>
 </p>
 <figure><img alt="Oscillogramme de la porte TTL · TP1 ELEN3." decoding="async" id="preuve-12" loading="lazy" src="assets/preuve-12.jpg"/><figcaption>Oscillogramme de la porte TTL · TP1 ELEN3.</figcaption>
 </figure>
@@ -488,7 +488,7 @@ void main() {
 <p class="summary">Calcul de suites, fonction de transfert en z et simulation d’un système discret.</p>
 <p class="proof-line"><strong>Modèle et calculs</strong><span>Fonction de transfert en z et simulation</span>
 </p><div class="tags"><span>Python</span><span>wxMaxima</span><span>Simulink</span><span>Transformée en z</span></div>
-<figure class="evidence-card"><figcaption>Exemple Python reproductible</figcaption><pre><code>y[n] = 0,8 x[n] + 0,2 x[n−1] − 0,4 x[n−2]</code></pre><a href="code/oml3-fir.py" download>Télécharger l’exemple Python</a><p class="source">Script reconstruit à partir de l’équation du TP7 OML3.</p></figure>
+<figure class="evidence-card"><figcaption>Exemple Python reproductible</figcaption><pre><code>y[n] = 0,8 x[n] + 0,2 x[n−1] − 0,4 x[n−2]</code></pre><a href="#oml3-fir-lecture">Lire le programme Python</a><p class="source">Script reconstruit à partir de l’équation du TP7 OML3.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Modèle étudié</h4>
 <p>y[n] = 0,8 x[n] + 0,2 x[n−1] − 0,4 x[n−2]</p>
@@ -506,7 +506,7 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <p class="source">Source : OML3, TP7, 25 novembre 2026, exercice 1.</p>
 <h4>Reproduire le calcul</h4>
 <p>Exemple Python reconstruit à partir de l’équation du TP, vérifié séparément ; ce n’est pas le fichier original.</p>
-<p><a download="" href="code/oml3-fir.py">Télécharger l’exemple Python</a>
+<p><a href="#oml3-fir-lecture">Lire le programme Python</a>
 </p>
 </details>
 </article>
@@ -819,13 +819,16 @@ xₙ : −2 → 2 → 4 → 5 → 5,5</code></pre><p class="source">Valeurs reca
 <h3>Index des extraits consultables</h3>
 <ul class="doclist"><li><a href="#balance">Balance · chaîne d’acquisition et mesures</a></li><li><a href="#pcb">Sablier · schéma et photographies</a></li><li><a href="#mcp">MCP4261 · tableau théorique</a></li><li><a href="#labview">LabVIEW · résultats et acquisition</a></li><li><a href="#process">CODESYS · compilation et diagnostic</a></li><li><a href="#discret">OML3 · modèle et exemple Python</a></li><li><a href="#pv">Photovoltaïque · synthèse des essais</a></li><li><a href="#asynchrone">MACH3 · interprétation des essais</a></li><li><a href="#transformateur">ENER3 · préparation des essais du transformateur</a></li>
 </ul>
-<h3>Jeux de données expérimentales</h3>
-<p>Transcriptions des tableaux originaux, au format CSV séparé par des points-virgules.</p>
-<ul class="doclist"><li><a download="" href="data/mcc-a-vide.csv">MCC à vide · 15 points de mesure</a></li><li><a download="" href="data/mcc-en-charge.csv">MCC en charge · 8 points de mesure</a></li><li><a download="" href="data/ttl-cmos.csv">TTL/CMOS · 4 temps de commutation</a></li>
-</ul>
-<h3>Exemples reproductibles</h3>
-<ul class="doclist"><li><a download="" href="code/oml3-fir.py">OML3 · calcul d’une réponse FIR (Python)</a>, exemple reconstruit à partir de l’équation du TP.</li>
-</ul>
+<h3>Mesures et programme</h3><div class="readers"><section class="reader" id="mcc-a-vide-lecture"><header><h4>Génératrice à vide</h4><small>15 relevés du TP</small></header><div class="reader-body" role="region" aria-label="Génératrice à vide" tabindex="0"><table><thead><tr><th scope="col">Vitesse (tr/min)</th><th scope="col">Tension mesurée (V)</th></tr></thead><tbody><tr><td>100</td><td>54</td></tr><tr><td>200</td><td>70</td></tr><tr><td>300</td><td>79</td></tr><tr><td>400</td><td>90</td></tr><tr><td>500</td><td>101</td></tr><tr><td>600</td><td>120</td></tr><tr><td>700</td><td>125</td></tr><tr><td>800</td><td>137</td></tr><tr><td>900</td><td>150</td></tr><tr><td>1000</td><td>161</td></tr><tr><td>1100</td><td>180</td></tr><tr><td>1200</td><td>191</td></tr><tr><td>1300</td><td>205</td></tr><tr><td>1400</td><td>220</td></tr><tr><td>1500</td><td>230</td></tr></tbody></table></div><a download href="data/mcc-a-vide.csv">Enregistrer le fichier CSV</a></section><section class="reader" id="mcc-en-charge-lecture"><header><h4>Moteur en charge</h4><small>8 relevés du TP</small></header><div class="reader-body" role="region" aria-label="Moteur en charge" tabindex="0"><table><thead><tr><th scope="col">Charge (%)</th><th scope="col">Vitesse (tr/min)</th><th scope="col">Couple (%)</th><th scope="col">Courant induit (A)</th><th scope="col">Courant excitation (A)</th><th scope="col">Tension induit (V)</th></tr></thead><tbody><tr><td>0</td><td>1505</td><td>3</td><td>1,00</td><td>0,8</td><td>236</td></tr><tr><td>10</td><td>1505</td><td>22</td><td>3,27</td><td>0,8</td><td>236</td></tr><tr><td>20</td><td>1505</td><td>33</td><td>5,11</td><td>0,8</td><td>236</td></tr><tr><td>30</td><td>1505</td><td>43</td><td>7,30</td><td>0,8</td><td>236</td></tr><tr><td>40</td><td>1505</td><td>50</td><td>7,60</td><td>0,8</td><td>236</td></tr><tr><td>50</td><td>1505</td><td>53,2</td><td>8,18</td><td>0,8</td><td>236</td></tr><tr><td>60</td><td>1505</td><td>55,4</td><td>8,60</td><td>0,8</td><td>236</td></tr><tr><td>70</td><td>1505</td><td>56,5</td><td>9,50</td><td>0,8</td><td>236</td></tr></tbody></table></div><a download href="data/mcc-en-charge.csv">Enregistrer le fichier CSV</a></section><section class="reader" id="ttl-cmos-lecture"><header><h4>Commutation TTL et CMOS</h4><small>4 relevés du TP</small></header><div class="reader-body" role="region" aria-label="Commutation TTL et CMOS" tabindex="0"><table><thead><tr><th scope="col">Temps (ns)</th><th scope="col">TTL</th><th scope="col">CMOS</th><th scope="col">CMOS + 47 pF</th></tr></thead><tbody><tr><td>tr</td><td>12</td><td>41.40</td><td>66.40</td></tr><tr><td>tf</td><td>20.60</td><td>40.20</td><td>66.40</td></tr><tr><td>tplh</td><td>18.40</td><td>72</td><td>96.80</td></tr><tr><td>tphl</td><td>27.20</td><td>67.20</td><td>95.20</td></tr></tbody></table></div><a download href="data/ttl-cmos.csv">Enregistrer le fichier CSV</a></section><section class="reader" id="oml3-fir-lecture"><header><h4>Filtrage numérique en Python</h4><small>Exemple reconstruit à partir de l’équation du TP OML3.</small></header><div class="reader-body" role="region" aria-label="Filtrage numérique en Python" tabindex="0"><pre><code># Exemple de reproduction du modèle FIR étudié en OML3.
+# Conditions initiales nulles, Python 3 (bibliothèque standard).
+x = [3 - n/3 for n in range(20)]
+def sample(n):
+    return x[n] if 0 &lt;= n &lt; len(x) else 0.0
+y = [0.8*sample(n) + 0.2*sample(n-1) - 0.4*sample(n-2)
+     for n in range(len(x))]
+assert abs(y[0] - 2.4) &lt; 1e-12
+for n, value in enumerate(y):
+    print(n, round(value, 6))</code></pre></div><a download href="code/oml3-fir.py">Enregistrer le fichier Python</a></section></div>
 </section></div>
 <section id="cv" class="shell application"><div>
 <p class="label">CANDIDATURE</p>
@@ -833,7 +836,7 @@ xₙ : −2 → 2 → 4 → 5 → 5,5</code></pre><p class="source">Valeurs reca
 <p>Je souhaite travailler sur des systèmes électroniques et automatisés, de l’intégration aux essais. Le rythme et la date de démarrage sont à convenir avec l’entreprise et l’IUT.</p><div class="actions"><a class="button" href="https://github.com/Godofwin">Voir mon profil GitHub</a></div>
 </div>
 </section>
-</main>
+</main><dialog id="image-reader" aria-labelledby="image-caption"><div class="viewer-toolbar"><a id="image-project">Voir la fiche du projet</a><button type="button" autofocus>Fermer ×</button></div><img alt=""><p id="image-caption"></p></dialog>
 <footer><div class="shell footer"><a class="brand" href="#accueil"><span class="monogram" aria-hidden="true">CR</span> Christ René</a>
 <nav aria-label="Liens en pied de page"><a href="#titre">Retour en haut</a><a href="#connaissances">Matières et TP</a><a href="#cv">Contact</a><a href="#galerie">Galerie</a><a href="#documentation">Données et code</a><button type="button" id="print-portfolio">Imprimer</button>
 </nav></div>

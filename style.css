@@ -359,3 +359,32 @@ html{scroll-padding-top:5.25rem}
  .study-prints{gap:.65rem}
 }
 @media print{.atelier{background:white;color:black}.cover-intro,.cover-byline,.cover-availability,.cover-copy h1 em{color:inherit}.bench-photo,.cover-actions,.study-prints{display:none}.cover-layout{display:block}}
+
+.readers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:1.25rem;margin:1.4rem 0}
+.reader,.gallery-item{min-width:0;background:#fffef9;border:1px solid #c9cfc5}
+.reader{scroll-margin-top:6rem}
+.reader header{padding:1.15rem;background:#193348;color:#fff}
+.reader header h4{margin:0 0 .4rem;font:500 1.65rem/1.1 Georgia,serif}
+.reader header small{color:#ddf782}
+.reader-body{max-height:22rem;overflow:auto;overscroll-behavior:contain}
+.reader table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.reader td,.reader th{padding:.45rem .7rem;border-bottom:1px solid #dae1d7;text-align:right}
+.reader th{background:#e8ede2;color:#132c36;position:sticky;top:0;font-size:.84rem}
+.reader tr:nth-child(even){background:#f2f4ed}
+.reader pre{margin:0;padding:1rem;font: .9rem/1.6 var(--mono);color:#e6f4ce;background:#122939}
+.reader>a{display:inline-block;margin:.65rem 1rem;font-size:.88rem}
+.gallery-grid{gap:1.25rem}
+.gallery-item{padding:.55rem .55rem 1rem;align-self:stretch}
+.gallery-item strong,.gallery-item small{margin-inline:.35rem}
+.gallery-image{margin-bottom:.55rem;background:#eff1ea;border-bottom:2px solid #aebd95}
+.gallery-item:hover,.gallery-item:focus-visible{border-color:#406453}
+.front-panel{width:100%;max-height:14rem;object-fit:contain;background:#e6e9e3;margin:0 0 1.4rem}
+.case-lab,.measurement{border-top:4px solid #8aab58}
+#image-reader{width:fit-content;max-width:min(96vw,82rem);max-height:95vh;overflow:auto;padding:.85rem;border:0;background:#10263b;color:white}
+#image-reader::backdrop{background:rgb(8 19 29 / .86)}
+.viewer-toolbar{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;margin-bottom:.75rem}
+.viewer-toolbar a{color:white}
+.viewer-toolbar button{margin-left:auto;background:#ddf782;color:#10263b;border:0;padding:.5rem .85rem;font-weight:650}
+#image-reader img{width:auto;min-width:min(55vw,32rem);max-width:100%;height:auto;max-height:70vh;object-fit:contain;margin:auto}
+#image-caption{margin-top:.7rem;max-width:75ch;color:#f4f4ef}
+@media(max-width:760px){.readers{grid-template-columns:1fr}.reader-body{max-height:18rem}.gallery-grid{gap:.65rem}}

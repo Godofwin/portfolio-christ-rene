@@ -83,7 +83,7 @@ proof.addEventListener('change', applyFilters);
 document.querySelector('#reset-filters').addEventListener('click', resetFilters);
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a[href^="#"]');
-  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (event.defaultPrevented || !link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   reveal(link.hash, true);
 });
 window.addEventListener('hashchange', () => reveal(location.hash));
@@ -142,3 +142,28 @@ function scheduleNavigationUpdate() {
 window.addEventListener('scroll', scheduleNavigationUpdate, {passive: true});
 window.addEventListener('resize', scheduleNavigationUpdate);
 updateNavigation();
+
+const imageReader = document.querySelector('#image-reader');
+const enlarged = imageReader.querySelector('img');
+const caption = document.querySelector('#image-caption');
+const projectLink = document.querySelector('#image-project');
+document.addEventListener('click', event => {
+  const link = event.target.closest('.gallery-item, .project-evidence a');
+  if (event.defaultPrevented || !link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const image = link.querySelector('img');
+  if (!image || !imageReader.showModal) return;
+  event.preventDefault();
+  const target = link.hash && document.getElementById(link.hash.slice(1));
+  const project = link.closest('.project') || target?.closest?.('.project');
+  projectLink.hidden = !project;
+  if (project) projectLink.href = '#' + project.id;
+  enlarged.src = image.currentSrc || image.src;
+  enlarged.alt = image.alt;
+  caption.textContent = link.querySelector('small')?.textContent || link.closest('figure')?.querySelector('figcaption')?.textContent || image.alt;
+  imageReader.showModal();
+}, true);
+projectLink.addEventListener('click', () => imageReader.close());
+imageReader.querySelector('button').addEventListener('click', () => imageReader.close());
+imageReader.addEventListener('click', event => {
+  if (event.target === imageReader && !imageReader.matches(':hover')) imageReader.close();
+});

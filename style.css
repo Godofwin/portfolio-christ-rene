@@ -292,3 +292,15 @@ html{scroll-padding-top:5.25rem}
 .project-cycle li { padding: .55rem .65rem; border-radius: .4rem; background: var(--white); }
 .project-cycle li::marker { color: var(--blue); font-weight: 750; }
 .project-cycle p { margin: 0; }
+
+@media (min-width: 800px) {
+  .project:not([hidden]):has(> .project-evidence.is-single) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, 32%);
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+  .project:has(> .project-evidence.is-single) > :not(.project-evidence, details) { grid-column: 1; }
+  .project:has(> .project-evidence.is-single) > details { grid-column: 1 / -1; }
+  .project > .project-evidence.is-single { grid-column: 2; grid-row: 1 / span 5; margin: 0 0 .65rem; }
+}

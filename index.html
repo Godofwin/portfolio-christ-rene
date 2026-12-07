@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Portfolio de Christ René, étudiant en BUT GEII à Belfort. Projets en électronique, systèmes embarqués, instrumentation et automatisme."><meta property="og:type" content="website"><meta property="og:title" content="Christ René · Portfolio d’ingénierie"><meta property="og:description" content="Prototypes, mesures et projets de Christ René, étudiant en BUT GEII à Belfort."><title>Christ René · Électronique et systèmes embarqués</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=preuves-2"><script defer src="app.js"></script>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Portfolio de Christ René, étudiant en BUT GEII à Belfort. Projets en électronique, systèmes embarqués, instrumentation et automatisme."><meta property="og:type" content="website"><meta property="og:title" content="Christ René · Portfolio d’ingénierie"><meta property="og:description" content="Prototypes, mesures et projets de Christ René, étudiant en BUT GEII à Belfort."><title>Christ René · Électronique et systèmes embarqués</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=preuves-3"><script defer src="app.js"></script>
 </head>
 <body><a class="skip" href="#titre">Aller au contenu</a>
 <header class="mast"><div class="shell mast-inner">
@@ -133,6 +133,7 @@
 <p class="summary">Interfaces de communication avec un capteur de température, un port d’E/S et un convertisseur numérique-analogique.</p>
 <p class="proof-line"><strong>Programme documenté</strong><span>Lecture du capteur TC77</span>
 </p><div class="tags"><span>SPI</span><span>MicroPython</span><span>Raspberry Pi Pico</span><span>PulseView</span></div>
+<div class="project-evidence is-single"><figure id="tp-spi-tc77-programme"><a href="assets/tp-spi-tc77-programme.png"><img src="assets/tp-spi-tc77-programme.png" alt="Programme MicroPython de lecture du TC77 et de conversion en température." width="671" height="601" loading="lazy" decoding="async"></a><figcaption>Programme MicroPython de lecture du TC77 et de conversion en température.</figcaption></figure></div>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux documentés</h4>
 <ul><li>Étude du TC77, du MCP23S08 et du MCP4821 à partir des documentations techniques.</li><li>Câblage et programmation en MicroPython avec Thonny.</li><li>Analyse des trames SPI avec PulseView.</li>
@@ -141,27 +142,28 @@
 <p>Le compte rendu contient un programme de lecture du TC77 et la méthode de conversion des données signées en température.</p>
 </details>
 </article>
-<article class="project" data-domain="Systèmes embarqués" data-measure="no" data-proof="etude" data-search="Potentiomètre numérique MCP4261 Systèmes embarqués SPI MCP4261 Raspberry Pi Pico Étude d’un double potentiomètre numérique piloté par SPI." id="mcp"><div class="meta">BUT2 · INFO31 · 30 novembre 2026</div>
+<article class="project" data-domain="Systèmes embarqués" data-measure="no" data-proof="essai" data-search="Potentiomètre numérique MCP4261 Systèmes embarqués SPI MCP4261 Raspberry Pi Pico Étude d’un double potentiomètre numérique piloté par SPI." id="mcp"><div class="meta">BUT2 · INFO31 · 30 novembre 2026</div>
 <h3>Potentiomètre numérique MCP4261</h3>
 <p class="summary">Étude d’un double potentiomètre numérique piloté par SPI.</p>
-<p class="proof-line"><strong>Étude et protocole</strong><span>Protocole de caractérisation du MCP4261</span>
+<p class="proof-line"><strong>Communication SPI vérifiée</strong><span>Position 128 écrite puis relue</span>
 </p><div class="tags"><span>SPI</span><span>MCP4261</span><span>Raspberry Pi Pico</span></div>
-<details><summary>Lire la fiche technique</summary>
-<h4>Travaux documentés</h4>
-<ul><li>Analyse de la datasheet du MCP4261-502E/P.</li><li>Étude du câblage et de la programmation avec Raspberry Pi Pico.</li><li>Préparation des essais de résistance, de tension et de communication.</li>
-</ul>
-<h4>Résultats et éléments de preuve</h4>
-<p>Caractéristiques étudiées : deux potentiomètres de 5 kΩ, résolution de 8 bits et mémoire non volatile.</p>
+<div class="project-evidence" aria-label="Schéma et photo du montage"><figure id="mcp-synoptique"><a href="assets/mcp-synoptique.jpg"><img src="assets/mcp-synoptique.jpg" alt="Synoptique manuscrit du TP : Pico, MCP4261, multimètre et analyseur logique." width="1100" height="619" loading="lazy" decoding="async"></a><figcaption>Synoptique manuscrit du TP : Pico, MCP4261, multimètre et analyseur logique.</figcaption></figure><figure id="mcp-cablage"><a href="assets/mcp-cablage.jpg"><img src="assets/mcp-cablage.jpg" alt="Photo de la carte d’interface Raspberry Pi Pico et des connexions du TP." width="619" height="1100" loading="lazy" decoding="async"></a><figcaption>Photo de la carte d’interface Raspberry Pi Pico et des connexions du TP.</figcaption></figure></div>
+<details><summary>Voir le protocole et les relevés</summary><div class="proof-protocol" id="mcp-protocole">
 <h4>Protocole de caractérisation</h4>
-<p>Le rapport prévoit cinq positions numériques du curseur. Les valeurs ci-dessous sont théoriques, calculées pour une piste nominale de 5 kΩ et une résistance de curseur typique de 75 Ω.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau technique"><table class="skills"><thead><tr><th scope="col">Position</th><th scope="col">R théorique</th><th scope="col">Mesure</th></tr></thead><tbody><tr><td>0</td><td>75 Ω</td><td>À compléter</td></tr><tr><td>64</td><td>1 325 Ω</td><td>À compléter</td></tr><tr><td>128</td><td>2 575 Ω</td><td>À compléter</td></tr><tr><td>192</td><td>3 825 Ω</td><td>À compléter</td></tr><tr><td>255</td><td>5 055 Ω</td><td>À compléter</td></tr></tbody></table></div>
-<p class="source">Source : INFO31, TP projet MCP4261 du 30 novembre 2026, §4.2.</p>
-</details>
+<ol class="protocol-steps">
+<li><strong>Câbler et instrumenter</strong><p>Alimenter le MCP4261 en 3,3 V et relier les masses. Brancher l’analyseur sur MOSI, SCK, CS et MISO. Pour la tension, relier la pointe du multimètre à P0W et COM à la masse.</p><p><a href="#mcp-synoptique">Voir le synoptique du montage</a> · <a href="#mcp-cablage">Voir le câblage</a></p></li>
+<li><strong>Écrire et relire le registre SPI</strong><p>En mode 0 à 100 kHz, envoyer <code>00 80</code> pour régler le curseur à 128, puis <code>0C 00</code> pour relire le registre. La réponse <code>FE 80</code> apparaît dans PulseView et Thonny affiche <strong>128</strong>.</p><div class="project-evidence"><figure id="mcp-pulseview"><a href="assets/mcp-pulseview.png"><img src="assets/mcp-pulseview.png" alt="Capture PulseView du TP : lecture envoyée 0C 00, réponse reçue FE 80." width="492" height="307" loading="lazy" decoding="async"></a><figcaption>Capture PulseView du TP : lecture envoyée 0C 00, réponse reçue FE 80.</figcaption></figure><figure id="mcp-console"><a href="assets/mcp-console.png"><img src="assets/mcp-console.png" alt="Capture Thonny du TP : position 128 lue à plusieurs reprises." width="249" height="177" loading="lazy" decoding="async"></a><figcaption>Capture Thonny du TP : position 128 lue à plusieurs reprises.</figcaption></figure></div></li>
+<li><strong>Relever la tension du curseur</strong><p>Appliquer 3,3 V entre P0A et P0B. Relever en tension continue la différence de potentiel entre P0W et P0B pour les positions programmées.</p><div class="project-evidence"><figure id="mcp-multimetre"><a href="assets/mcp-multimetre.jpg"><img src="assets/mcp-multimetre.jpg" alt="Photo du multimètre du TP affichant 6,6 mV en continu." width="619" height="1100" loading="lazy" decoding="async"></a><figcaption>Photo du multimètre du TP affichant 6,6 mV en continu.</figcaption></figure></div><p>La photo du compte rendu montre <strong>6,6 mV</strong> au multimètre. La position du curseur associée à ce relevé n’est pas indiquée sur la photo.</p></li>
+<li><strong>Comparer aux valeurs de référence</strong><p>Valeurs calculées pour une piste nominale de 5 kΩ, une résistance de curseur typique de 75 Ω et un diviseur de 3,3 V sans charge.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Valeurs de référence calculées"><table class="skills"><thead><tr><th scope="col">Position</th><th scope="col">Octets SPI</th><th scope="col">R<sub>WB</sub> calculée (Ω)</th><th scope="col">V<sub>W</sub> idéale (V)</th></tr></thead><tbody><tr><th scope="row">0</th><td><code>00 00</code></td><td>75</td><td>0,000</td></tr><tr><th scope="row">64</th><td><code>00 40</code></td><td>1 325</td><td>0,825</td></tr><tr><th scope="row">128</th><td><code>00 80</code></td><td>2 575</td><td>1,650</td></tr><tr><th scope="row">192</th><td><code>00 C0</code></td><td>3 825</td><td>2,475</td></tr><tr><th scope="row">255</th><td><code>00 FF</code></td><td>5 055</td><td>3,287</td></tr></tbody></table></div></li>
+</ol>
+<p class="source">Source : compte rendu du TP projet INFO31 du 30 novembre 2026, sections 3.3 à 4.2.</p></div></details>
 </article>
 <article class="project" data-domain="Systèmes embarqués" data-measure="no" data-proof="etude" data-search="Minuterie programmable sur FPGA Systèmes embarqués FPGA Analyse fonctionnelle Logique numérique Conception d’une minuterie destinée à simuler la gestion de l’éclairage." id="fpga"><div class="meta">BUT1 · SAÉ 2.2</div>
 <h3>Minuterie programmable sur FPGA</h3>
 <p class="summary">Conception d’une minuterie destinée à simuler la gestion de l’éclairage.</p>
 <p class="proof-line"><strong>Conception documentée</strong><span>Analyse fonctionnelle et synoptique</span>
 </p><div class="tags"><span>FPGA</span><span>Analyse fonctionnelle</span><span>Logique numérique</span></div>
+<figure class="evidence-card"><figcaption>Synoptique fonctionnel</figcaption><ol class="evidence-sequence"><li>START / STOP et réglage du temps</li><li>Logique de temporisation sur FPGA</li><li>Signalisation par LED</li></ol><p class="source">Synthèse du dossier d’analyse fonctionnelle, SAÉ 2.2.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux documentés</h4>
 <ul><li>Analyse du besoin et des contraintes à l’aide de la méthode APTE.</li><li>Définition des commandes START et STOP, du réglage du temps et de la signalisation par LEDs.</li><li>Élaboration d’un synoptique des chaînes d’information, d’énergie et de commande.</li>
@@ -175,6 +177,7 @@
 <p class="summary">Étude de la logique de commande d’une porte motorisée à partir des capteurs et des contacteurs.</p>
 <p class="proof-line"><strong>Conception documentée</strong><span>GRAFCET et logique de commande</span>
 </p><div class="tags"><span>WAGO</span><span>GRAFCET</span><span>CODESYS</span></div>
+<figure class="evidence-card"><figcaption>Organisation de la commande</figcaption><ol class="evidence-sequence"><li>5 entrées TOR</li><li>GRAFCET sur WAGO 750-8212</li><li>3 sorties TOR</li></ol><p class="source">Synthèse du bilan d’entrées-sorties et de la commande étudiée en AUTO3.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux documentés</h4>
 <ul><li>Bilan et adressage des cinq entrées TOR et trois sorties TOR.</li><li>Identification du WAGO 750-8212 et de ses modules 750-430 et 750-530.</li><li>Étude du GRAFCET et de la signalisation de mouvement.</li>
@@ -222,6 +225,7 @@
 <p class="summary">Mise en œuvre d’une carte National Instruments USB-6003 pour étudier des signaux électriques.</p>
 <p class="proof-line"><strong>Mesures rapportées</strong><span>10,01 Hz et 5,00 Vpp</span>
 </p><div class="tags"><span>LabVIEW</span><span>NI USB-6003</span><span>Acquisition</span></div>
+<div class="project-evidence is-single"><figure id="tp-labview-face-avant"><a href="assets/tp-labview-face-avant.png"><img src="assets/tp-labview-face-avant.png" alt="Face avant LabVIEW avec signal acquis et indicateurs de fréquence et d’amplitude." width="768" height="445" loading="lazy" decoding="async"></a><figcaption>Face avant LabVIEW avec signal acquis et indicateurs de fréquence et d’amplitude.</figcaption></figure></div>
 <details><summary>Lire la fiche technique</summary>
 <h4>Objectif</h4>
 <p>Acquérir, enregistrer et analyser des signaux électriques sur une carte NI USB-6003 avec LabVIEW.</p><div class="chain"><span class="node">GBF</span> → <span class="node">NI USB-6003 / AI0</span> → <span class="node">Assistant DAQ</span> → <span class="node">Graphe / fichier / spectre</span></div>
@@ -287,6 +291,7 @@
 <p class="summary">Analyse fonctionnelle d’un dispositif portable de mesure de température.</p>
 <p class="proof-line"><strong>Analyse fonctionnelle</strong><span>Fonctions et chaîne de mesure</span>
 </p><div class="tags"><span>Capteur</span><span>Analyse fonctionnelle</span><span>Affichage</span></div>
+<figure class="evidence-card"><figcaption>Chaîne de mesure étudiée</figcaption><ol class="evidence-sequence"><li>Détection de température</li><li>Traitement de la mesure</li><li>Affichage °C / °F</li></ol><p class="source">Synoptique synthétisé à partir du dossier d’analyse fonctionnelle.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux documentés</h4>
 <ul><li>Analyse du cahier des charges partiel.</li><li>Identification des fonctions et contraintes du thermomètre.</li><li>Élaboration du synoptique pour la mesure et l’affichage en degrés Celsius et Fahrenheit.</li>
@@ -353,8 +358,8 @@ void main() {
 <details><summary>Lire la fiche technique</summary>
 <ul><li>Simulation d’une diode 1N4148 polarisée à 1 mA.</li><li>Étude de la variation de VAK de −100 °C à +100 °C.</li><li>Détermination du coefficient de température et étude de l’erreur de linéarisation.</li><li>Étude d’un circuit de conditionnement et d’une thermistance.</li>
 </ul>
-<h4>État des preuves</h4>
-<p>Le compte rendu documente la méthode de simulation ; les coefficients et résultats définitifs doivent encore être revérifiés.</p>
+<h4>Résultat de la simulation PSpice</h4>
+<p>Sur la plage simulée de −100 °C à +100 °C, la pente calculée sur la droite de linéarisation est de <strong>−1,93 mV/°C</strong> pour la diode 1N4148 polarisée à 1 mA.</p>
 <p class="source">Source : TP1 PAPP31, archive des cours.</p>
 </details>
 </article>
@@ -379,6 +384,7 @@ void main() {
 <p class="summary">Prise en main de MicroPython et communication avec un capteur de température TC74.</p>
 <p class="proof-line"><strong>Essai rapporté</strong><span>Réception ASCII documentée</span>
 </p><div class="tags"><span>RS232</span><span>I2C</span><span>TC74</span><span>MicroPython</span><span>PulseView</span></div>
+<div class="project-evidence is-single"><figure id="tp-rs232-cablage"><a href="assets/tp-rs232-cablage.png"><img src="assets/tp-rs232-cablage.png" alt="Schéma de câblage du Raspberry Pi Pico et de l’analyseur logique pour le TP RS232." width="511" height="314" loading="lazy" decoding="async"></a><figcaption>Schéma de câblage du Raspberry Pi Pico et de l’analyseur logique pour le TP RS232.</figcaption></figure></div>
 <details><summary>Lire la fiche technique</summary>
 <ul><li>Configuration de Raspberry Pi Pico avec Thonny.</li><li>Émission de caractères ASCII et observation de trames série.</li><li>Étude des requêtes I2C pour acquérir la température du TC74.</li>
 </ul>
@@ -447,6 +453,7 @@ void main() {
 <p class="summary">Exploration de l’exécution locale d’un modèle de langage et de son environnement logiciel.</p>
 <p class="proof-line"><strong>Expérimentation déclarée</strong><span>Exploration d’Ollama et de son environnement local</span>
 </p><div class="tags"><span>Qwen3 4B</span><span>Ollama</span><span>Windows</span><span>WSL</span><span>Docker</span></div>
+<figure class="evidence-card"><figcaption>Exemple reproductible avec Ollama</figcaption><pre><code>ollama run qwen3:4b</code></pre><p class="source">Commande proposée pour reproduire le lancement. L’expérimentation et l’environnement Windows, WSL et Docker sont décrits dans le CV.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Expérimentation déclarée</h4>
 <p>Mon CV décrit l’installation et l’expérimentation de Qwen3 4B avec Ollama, ainsi que la configuration d’un environnement sous Windows, WSL et Docker.</p>
@@ -462,6 +469,7 @@ void main() {
 <p class="summary">Étude expérimentale de la caractéristique courant-tension et du point de puissance maximale.</p>
 <p class="proof-line"><strong>Mesures rapportées</strong><span>Puissance maximale rapportée ≈ 45,9 W</span>
 </p><div class="tags"><span>TE1300P</span><span>Rhéostat</span><span>Mesures électriques</span></div>
+<figure class="evidence-card"><figcaption>Résultat extrait du rapport</figcaption><div class="evidence-values"><strong>45,9 W</strong><span>Puissance maximale rapportée lors des essais à charge variable. Calcul utilisé : P = U × I.</span></div><p class="source">Compte rendu BUT1, essais et mesures photovoltaïques.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux documentés</h4>
 <ul><li>Lecture des caractéristiques nominales du panneau TE1300P.</li><li>Essais à charge variable avec deux rhéostats ; relevés de tension et de courant.</li><li>Calcul de la puissance P = U × I et étude des courbes.</li>
@@ -476,6 +484,7 @@ void main() {
 <p class="summary">Étude et câblage de circuits d’éclairage et de distribution sur un support pédagogique.</p>
 <p class="proof-line"><strong>Diagnostic rapporté</strong><span>Correction d’une borne mal serrée</span>
 </p><div class="tags"><span>Schémas électriques</span><span>Télérupteur</span><span>Diagnostic</span></div>
+<figure class="evidence-card"><figcaption>Démarche de réalisation</figcaption><ol class="evidence-sequence"><li>Schéma architectural et répartition</li><li>Dossier de fabrication</li><li>Câblage et diagnostic sur support pédagogique</li></ol><p class="source">Synthèse du dossier AC1.3, installation domestique.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux documentés</h4>
 <ul><li>Analyse du cahier des charges, schéma architectural et schéma de répartition.</li><li>Nomenclature, devis et dossier de fabrication.</li><li>Câblage d’éclairage simple, va-et-vient, télérupteur et prise sur support pédagogique.</li>
@@ -489,6 +498,7 @@ void main() {
 <p class="summary">Calcul de suites, fonction de transfert en z et simulation d’un système discret.</p>
 <p class="proof-line"><strong>Modèle et calculs</strong><span>Fonction de transfert en z et simulation</span>
 </p><div class="tags"><span>Python</span><span>wxMaxima</span><span>Simulink</span><span>Transformée en z</span></div>
+<figure class="evidence-card"><figcaption>Exemple Python reproductible</figcaption><pre><code>y[n] = 0,8 x[n] + 0,2 x[n−1] − 0,4 x[n−2]</code></pre><a href="code/oml3-fir.py" download>Télécharger l’exemple Python</a><p class="source">Script reconstruit à partir de l’équation du TP7 OML3.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Modèle étudié</h4>
 <p>y[n] = 0,8 x[n] + 0,2 x[n−1] − 0,4 x[n−2]</p>
@@ -515,6 +525,7 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <p class="summary">Étude de cas : cartographie des processus d’un chantier CVC et d’un atelier de réparation.</p>
 <p class="proof-line"><strong>Étude de cas</strong><span>Travail pédagogique</span>
 </p><div class="tags"><span>ISO 9001</span><span>Cartographie</span><span>PESTEL</span><span>SWOT</span></div>
+<figure class="evidence-card"><figcaption>Extrait de la cartographie du chantier CVC</figcaption><ol class="evidence-sequence"><li>Demande et conception</li><li>Approvisionnement et préparation</li><li>Travaux</li><li>Contrôle et réception</li></ol><p class="source">Synthèse de l’étude de cas VE3, TP1 chantier CVC.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux documentés</h4>
 <ul><li>Identification des processus de pilotage, de réalisation et de support.</li><li>Analyse des entrées, sorties, ressources et interfaces entre services.</li><li>Proposition d’indicateurs qualité, analyse PESTEL et SWOT.</li>
@@ -530,6 +541,7 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <p class="summary">Étude du comportement à vide, rotor bloqué et en charge.</p>
 <p class="proof-line"><strong>Notes de TP et méthode</strong><span>Glissement, couple et rendement</span>
 </p><div class="tags"><span>Glissement</span><span>Couple</span><span>Rendement</span><span>Étoile / triangle</span></div>
+<figure class="evidence-card"><figcaption>Exemple chiffré tiré des notes de TP</figcaption><div class="evidence-values"><strong>0,127</strong><span>Rapport P/S calculé à partir de 61,9 W et 486,8 VA, dans l’exemple à vide.</span></div><p class="source">Notes d’interprétation du TP MACH3.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Notions étudiées</h4>
 <ul><li>Vitesse de synchronisme, glissement et équilibre couple moteur / couple résistant.</li><li>Puissances active, réactive et apparente ; bilan des pertes et rendement.</li><li>Essais à vide, rotor bloqué et en charge ; comparaison rotor à cage et rotor bobiné.</li>
@@ -544,6 +556,7 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <p class="summary">Préparation d’une caractérisation électrique d’un transformateur à plusieurs secondaires.</p>
 <p class="proof-line"><strong>Préparation de TP</strong><span>Protocole de caractérisation</span>
 </p><div class="tags"><span>Transformateur</span><span>Couplage</span><span>Pertes</span><span>Rendement</span></div>
+<figure class="evidence-card"><figcaption>Plan d’essais du transformateur</figcaption><ol class="evidence-sequence"><li>À vide · rapport de transformation et pertes fer</li><li>En charge · évolution de la tension</li><li>En court-circuit sous tension réduite · pertes Joule</li></ol><p class="source">Synthèse de la préparation du TP ENER3.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Travaux préparatoires</h4>
 <ul><li>Étude du rapport de transformation et des polarités des enroulements.</li><li>Préparation des essais à vide, en charge et en court-circuit sous tension réduite.</li><li>Modélisation des pertes fer et Joule et méthode d’évaluation du rendement.</li>
@@ -558,6 +571,7 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <p class="summary">Passage du schéma de raccordement à un programme de commande structuré en étapes.</p>
 <p class="proof-line"><strong>Compilation documentée</strong><span>Vérification logicielle</span>
 </p><div class="tags"><span>CODESYS 3.5</span><span>WAGO PFC200</span><span>Ladder</span></div>
+<figure class="evidence-card"><figcaption>Résultat de compilation documenté</figcaption><div class="evidence-values"><strong>0 erreur</strong><span>0 avertissement dans CODESYS, selon la fiche AC4.1 ESE.</span></div><p class="source">Compte rendu d’implantation logicielle.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Ma contribution</h4>
 <p>J’ai repéré les entrées, déclaré les variables, puis programmé les séquences d’avance, de montée, de retour et de descente. J’ai ajouté les temporisations TON et observé les variables dans CODESYS au fil de l’intégration.</p>
@@ -602,6 +616,7 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <p class="summary">Comparer plusieurs méthodes de calcul d’aire sous une courbe.</p>
 <p class="proof-line"><strong>Calculs et scripts documentés</strong><span>Méthode des rectangles et calcul symbolique</span>
 </p><div class="tags"><span>Python</span><span>wxMaxima</span><span>Excel</span><span>MATLAB</span></div>
+<figure class="evidence-card"><figcaption>Calcul par rectangles</figcaption><pre><code>A ≈ Δt × Σ f(tᵢ)</code></pre><p class="source">Expression de calcul synthétisée à partir du TP3 OML2 sur l’intégration numérique.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Démarche</h4>
 <p>Échantillonner une fonction, additionner les valeurs pondérées par le pas et comparer le résultat à une intégrale calculée par un outil symbolique. Le rapport applique notamment cette méthode à une fonction sinusoïdale.</p>
@@ -615,6 +630,8 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <p class="summary">Isoler la récurrence, calculer une suite en Python et relier les indices des échantillons au temps.</p>
 <p class="proof-line"><strong>Calcul documenté</strong><span>Récurrence et réponse indicielle</span>
 </p><div class="tags"><span>Python</span><span>Transformée en z</span><span>Échantillonnage</span></div>
+<figure class="evidence-card"><figcaption>Premiers résultats calculés</figcaption><pre><code>xₙ₊₁ = (xₙ + 6) / 2
+xₙ : −2 → 2 → 4 → 5 → 5,5</code></pre><p class="source">Valeurs recalculées à partir de la récurrence et de la condition initiale du TP8 OML3.</p></figure>
 <details><summary>Lire la fiche technique</summary>
 <h4>Modèle étudié</h4>
 <p>Pour n ≥ 0, l’entrée échelon vaut 1. L’équation 2xₙ₊₁ = xₙ + 6 donne xₙ₊₁ = (xₙ + 6)/2, avec x₀ = −2. Pour une fréquence d’échantillonnage de 100 Hz, Tₑ = 10 ms.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Premières valeurs de la récurrence"><table class="skills"><caption>Valeurs calculées à partir de la récurrence</caption><thead><tr><th scope="col">n</th><th scope="col">Temps</th><th scope="col">xₙ</th></tr></thead><tbody><tr><th scope="row">0</th><td>0 ms</td><td>−2</td></tr><tr><th scope="row">1</th><td>10 ms</td><td>2</td></tr><tr><th scope="row">2</th><td>20 ms</td><td>4</td></tr><tr><th scope="row">3</th><td>30 ms</td><td>5</td></tr><tr><th scope="row">4</th><td>40 ms</td><td>5,5</td></tr></tbody></table></div>
@@ -792,7 +809,15 @@ y = [0.8*x(n) + 0.2*x(n-1) - 0.4*x(n-2)
 <a class="gallery-item" href="#tp-elen21-spectre-psim"><div class="gallery-image"><img src="assets/tp-elen21-spectre-psim.png" alt="Spectre harmonique obtenu dans la simulation PSIM du TP ELEN21." width="666" height="229" loading="lazy" decoding="async"></div><strong>Analyse spectrale et reconstruction sous PSIM</strong><small>Spectre harmonique obtenu dans la simulation PSIM du TP ELEN21.</small></a>
 <a class="gallery-item" href="#sae-balance-moniteur-serie"><div class="gallery-image"><img src="assets/sae-balance-moniteur-serie.png" alt="Valeurs numériques relevées dans le moniteur série Arduino." width="487" height="441" loading="lazy" decoding="async"></div><strong>Balance électronique instrumentée</strong><small>Valeurs numériques relevées dans le moniteur série Arduino.</small></a>
 <a class="gallery-item" href="#sae-pupitre-de-commande"><div class="gallery-image"><img src="assets/sae-pupitre-de-commande.jpg" alt="Pupitre de commande du banc électropneumatique." width="1100" height="825" loading="lazy" decoding="async"></div><strong>Commande électropneumatique de vérins</strong><small>Pupitre de commande du banc électropneumatique.</small></a>
-<a class="gallery-item" href="#sae-ilot-distributeurs-festo"><div class="gallery-image"><img src="assets/sae-ilot-distributeurs-festo.jpg" alt="Îlot de distributeurs Festo et prises de raccordement." width="416" height="556" loading="lazy" decoding="async"></div><strong>Commande électropneumatique de vérins</strong><small>Îlot de distributeurs Festo et prises de raccordement.</small></a></div>
+<a class="gallery-item" href="#sae-ilot-distributeurs-festo"><div class="gallery-image"><img src="assets/sae-ilot-distributeurs-festo.jpg" alt="Îlot de distributeurs Festo et prises de raccordement." width="416" height="556" loading="lazy" decoding="async"></div><strong>Commande électropneumatique de vérins</strong><small>Îlot de distributeurs Festo et prises de raccordement.</small></a>
+<a class="gallery-item" href="#tp-spi-tc77-programme"><div class="gallery-image"><img src="assets/tp-spi-tc77-programme.png" alt="Programme MicroPython de lecture du TC77 et de conversion en température." width="671" height="601" loading="lazy" decoding="async"></div><strong>Communication SPI sur Raspberry Pi Pico</strong><small>Programme MicroPython de lecture du TC77 et de conversion en température.</small></a>
+<a class="gallery-item" href="#mcp-synoptique"><div class="gallery-image"><img src="assets/mcp-synoptique.jpg" alt="Synoptique manuscrit du TP : Pico, MCP4261, multimètre et analyseur logique." width="1100" height="619" loading="lazy" decoding="async"></div><strong>Potentiomètre numérique MCP4261</strong><small>Synoptique manuscrit du TP : Pico, MCP4261, multimètre et analyseur logique.</small></a>
+<a class="gallery-item" href="#mcp-cablage"><div class="gallery-image"><img src="assets/mcp-cablage.jpg" alt="Photo de la carte d’interface Raspberry Pi Pico et des connexions du TP." width="619" height="1100" loading="lazy" decoding="async"></div><strong>Potentiomètre numérique MCP4261</strong><small>Photo de la carte d’interface Raspberry Pi Pico et des connexions du TP.</small></a>
+<a class="gallery-item" href="#mcp-pulseview"><div class="gallery-image"><img src="assets/mcp-pulseview.png" alt="Capture PulseView du TP : lecture envoyée 0C 00, réponse reçue FE 80." width="492" height="307" loading="lazy" decoding="async"></div><strong>Potentiomètre numérique MCP4261</strong><small>Capture PulseView du TP : lecture envoyée 0C 00, réponse reçue FE 80.</small></a>
+<a class="gallery-item" href="#mcp-console"><div class="gallery-image"><img src="assets/mcp-console.png" alt="Capture Thonny du TP : position 128 lue à plusieurs reprises." width="249" height="177" loading="lazy" decoding="async"></div><strong>Potentiomètre numérique MCP4261</strong><small>Capture Thonny du TP : position 128 lue à plusieurs reprises.</small></a>
+<a class="gallery-item" href="#mcp-multimetre"><div class="gallery-image"><img src="assets/mcp-multimetre.jpg" alt="Photo du multimètre du TP affichant 6,6 mV en continu." width="619" height="1100" loading="lazy" decoding="async"></div><strong>Potentiomètre numérique MCP4261</strong><small>Photo du multimètre du TP affichant 6,6 mV en continu.</small></a>
+<a class="gallery-item" href="#tp-labview-face-avant"><div class="gallery-image"><img src="assets/tp-labview-face-avant.png" alt="Face avant LabVIEW avec signal acquis et indicateurs de fréquence et d’amplitude." width="768" height="445" loading="lazy" decoding="async"></div><strong>Acquisition de signaux avec LabVIEW</strong><small>Face avant LabVIEW avec signal acquis et indicateurs de fréquence et d’amplitude.</small></a>
+<a class="gallery-item" href="#tp-rs232-cablage"><div class="gallery-image"><img src="assets/tp-rs232-cablage.png" alt="Schéma de câblage du Raspberry Pi Pico et de l’analyseur logique pour le TP RS232." width="511" height="314" loading="lazy" decoding="async"></div><strong>Communications série RS232 et I2C</strong><small>Schéma de câblage du Raspberry Pi Pico et de l’analyseur logique pour le TP RS232.</small></a></div>
 </section>
 <section id="documentation">
 <h2>Bibliothèque technique</h2>

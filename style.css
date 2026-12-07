@@ -304,3 +304,17 @@ html{scroll-padding-top:5.25rem}
   .project:has(> .project-evidence.is-single) > details { grid-column: 1 / -1; }
   .project > .project-evidence.is-single { grid-column: 2; grid-row: 1 / span 5; margin: 0 0 .65rem; }
 }
+
+.evidence-card { margin: 1rem 0; max-width: 62rem; padding: 1rem; border: 1px solid #c9d5fa; border-radius: .6rem; background: #e8edfb; }
+.evidence-card figcaption { color: var(--deep); font-weight: 750; margin-bottom: .6rem; }
+.evidence-card .source { margin: .55rem 0 0; }
+.evidence-card pre { overflow-x: auto; margin: .5rem 0; padding: .65rem .8rem; background: var(--white); border-radius: .4rem; }
+.evidence-sequence { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,11rem),1fr)); gap: .45rem; margin: 0; padding: 0; list-style-position: inside; }
+.evidence-sequence li { background: var(--white); padding: .5rem .65rem; border-radius: .4rem; }
+.evidence-sequence li::marker { color: var(--blue); font-weight: 750; }
+.evidence-values { display: flex; flex-wrap: wrap; gap: .35rem .8rem; align-items: baseline; }
+.evidence-values strong { color: var(--deep); font-size: 1.4rem; }
+.protocol-steps { padding-left: 1.35rem; }
+.protocol-steps > li { padding-left: .3rem; margin: 1rem 0; }
+.protocol-steps > li::marker { color: var(--blue); font-weight: 750; }
+.protocol-steps > li > p { margin: .45rem 0; }

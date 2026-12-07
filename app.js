@@ -167,3 +167,26 @@ imageReader.querySelector('button').addEventListener('click', () => imageReader.
 imageReader.addEventListener('click', event => {
   if (event.target === imageReader && !imageReader.matches(':hover')) imageReader.close();
 });
+
+const studioSwitch = document.querySelector('.studio-switch');
+const featuredProjects = {
+  pcb: ['Sablier électronique', '91ed270667c7.jpg', 'Prototype du sablier électronique avec ses fils d’alimentation'],
+  balance: ['Balance électronique', 'balance-pont-jauges.jpg', 'Pont de jauges et multimètre sur le banc de mesure'],
+  mcp: ['Potentiomètre numérique MCP4261', 'mcp-cablage.jpg', 'Câblage du potentiomètre numérique pour les essais SPI']
+};
+if (studioSwitch) {
+  const panel = document.querySelector('#studio-feature');
+  const photo = panel.querySelector('img');
+  studioSwitch.hidden = false;
+  studioSwitch.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    const project = button.dataset.project;
+    const [title, file, description] = featuredProjects[project];
+    photo.src = 'assets/' + file;
+    photo.alt = description;
+    panel.querySelector('figcaption span').textContent = title;
+    for (const link of panel.querySelectorAll('a')) link.hash = project;
+    for (const choice of studioSwitch.children) choice.setAttribute('aria-pressed', String(choice === button));
+  });
+}
